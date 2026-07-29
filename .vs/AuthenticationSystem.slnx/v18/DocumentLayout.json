@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\authenticationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\authenticationapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\configuration\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\configuration\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\migrations\\20260714010749_initialidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\migrations\\20260714010749_initialidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|c:\\users\\migae\\onedrive\\documentos\\escuela\\ingenieria\\9no\\desarrollo web integral\\proyectos\\authenticationsystem\\authenticationapi\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{464DDB4D-8236-7096-0B23-1AEADEC99176}|AuthenticationAPI\\AuthenticationAPI.csproj|solutionrelative:authenticationapi\\interfaces\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Program.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Program.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T00:18:59.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:09:34.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\appsettings.json",
+              "RelativeToolTip": "AuthenticationAPI\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T00:28:40.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T01:02:09.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T00:55:46.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T00:51:34.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Services\\UserService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Services\\UserService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwBMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:42:06.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T00:07:40.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:50:36.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T00:06:35.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Configuration\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T00:19:31.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthenticationAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\AuthenticationAPI.csproj",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\AuthenticationAPI.csproj",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\AuthenticationAPI.csproj",
+              "RelativeToolTip": "AuthenticationAPI\\AuthenticationAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-14T01:06:25.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\DTO\\UserDto.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\DTO\\UserDto.cs",
+              "RelativeToolTip": "AuthenticationAPI\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:33:29.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AuthenticationAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-28T18:27:43.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T01:11:20.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Services\\AuthService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T01:19:36.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T01:09:38.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T00:37:41.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260714010749_InitialIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Migrations\\20260714010749_InitialIdentity.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Migrations\\20260714010749_InitialIdentity.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Migrations\\20260714010749_InitialIdentity.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Migrations\\20260714010749_InitialIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T01:07:50.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Interfaces\\ITokenService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Interfaces\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Interfaces\\ITokenService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Interfaces\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T01:07:25.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "AuthenticationAPI\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\migae\\OneDrive\\Documentos\\Escuela\\Ingenieria\\9no\\Desarrollo Web Integral\\Proyectos\\AuthenticationSystem\\AuthenticationAPI\\Services\\TokenService.cs",
+              "RelativeToolTip": "AuthenticationAPI\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T01:12:55.744Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
